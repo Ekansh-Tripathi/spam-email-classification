@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,Training_Time
+Naive Bayes,0.9631782945736435,1.0,0.703125,0.8256880733944955,0.04633164405822754
